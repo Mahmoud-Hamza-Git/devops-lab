@@ -1,5 +1,9 @@
 # DevOps Lab
 
+My hands-on lab for learning DevOps. I practice on a real Ubuntu server and write down every step, so I can rebuild the lab from scratch.
+
+- [Journal](JOURNAL.md): what broke, why, and how I fixed it.
+
 ## Lab setup
 
 - Server: Dell Precision 7510, 15 GB RAM, 128 GB SSD (OS), 500 GB HDD
